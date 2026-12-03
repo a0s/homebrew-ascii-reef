@@ -7,9 +7,9 @@ saver with a clownfish and a sea anemone drawn in text characters.
 brew install --cask a0s/ascii-reef/ascii-reef
 ```
 
-Then open **System Settings → Wallpaper → Screen Saver…** (on macOS 13 it is
-**System Settings → Screen Saver**), scroll down to **Other** and pick
-**ASCII Reef**.
+Then open **System Settings → Wallpaper → Screen Saver…**, choose **Custom** and
+pick **ASCII Reef** at the very bottom, under **Other**. The steps with pictures
+are in the [ASCII Reef README](https://github.com/a0s/ascii-reef#turn-it-on).
 
 To remove it:
 
