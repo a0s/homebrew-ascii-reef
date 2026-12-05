@@ -1,10 +1,10 @@
 cask "ascii-reef" do
-  version "1.0.6"
-  sha256 "19111988c58dd6cefda42602aafeff7804820b5dc2590503fce6d70162e34a74"
+  version "1.1.0"
+  sha256 "48a5cf784be0266d4f3bddf413e8723490bb86647eccfa757e2c557bf3bf9d1b"
 
   url "https://github.com/a0s/ascii-reef/releases/download/v#{version}/AsciiReef.saver.zip"
   name "ASCII Reef"
-  desc "Screen saver with a clownfish and an anemone drawn in text characters"
+  desc "Screen saver with a clownfish, a crab and an anemone drawn in text characters"
   homepage "https://github.com/a0s/ascii-reef"
 
   livecheck do
