@@ -1,6 +1,6 @@
 cask "ascii-reef" do
-  version "1.1.0"
-  sha256 "48a5cf784be0266d4f3bddf413e8723490bb86647eccfa757e2c557bf3bf9d1b"
+  version "1.2.0"
+  sha256 "f12a73183ea0f3911cb5d330bff4d5eef6d52e5402f5bf7deb3c951b987842fc"
 
   url "https://github.com/a0s/ascii-reef/releases/download/v#{version}/AsciiReef.saver.zip"
   name "ASCII Reef"
